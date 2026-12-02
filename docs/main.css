@@ -11,6 +11,7 @@
 html, body {
 	color: whitesmoke;
 	background-color: #222;
+	font-family: 'lato', sans-serif;
 	margin: 0;
 	padding: 0;
 	display: flex;
@@ -28,6 +29,7 @@ h1 {
 	font-family: 'homestead';
 	font-size: 8em;
 	font-weight: 400;
+	line-height: 0.9
 }
 
 h2 {
@@ -50,16 +52,19 @@ h3 {
 	font-weight: 300;
 }
 
-p {
+p, ul {
 	display: block;
 	text-align: justify;
-	padding: 0;
+	padding: 1em;
 	margin:
-		0.5em 0
-		1em 0;
-	font-family: 'lato';
+		0.5em 1em
+		1em 1em;
 	font-size: 2em;
 	font-weight: 400;
+}
+
+a {
+	color: #a9d8ff;
 }
 
 cite {
@@ -82,4 +87,19 @@ cite {
 
 img {
 	width: 65%;
+}
+
+main {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+nav {
+	font-size: 1.5rem;
+}
+
+nav ul {
+	padding: 0;
+	list-style-position: inside;
 }
