@@ -84,7 +84,7 @@ img {
 	width: 65%;
 }
 
-main {
+main.index {
 	display: flex;
 	flex-direction: column;
 	align-items: center;
