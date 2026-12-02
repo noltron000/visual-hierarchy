@@ -11,7 +11,7 @@ Those items should likewise be the most important items on the page, in other wo
 
 <div align="center">
 	<img
-		src='./assets/design-elements.jpg'
+		src='./docs/assets/design-elements.jpg'
 		alt='Design elements'
 		width='50%'
 		height='50%'
