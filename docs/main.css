@@ -8,7 +8,8 @@
 	font-weight: normal;
 }
 
-html, body {
+html,
+body {
 	color: whitesmoke;
 	background-color: #222;
 	font-family: 'lato', sans-serif;
@@ -19,25 +20,20 @@ html, body {
 	justify-content: center;
 }
 
-
 h1 {
 	text-align: center;
 	padding: 0;
-	margin:
-		0.5em 0
-		-0.25em 0;
+	margin: 0.5em 0 -0.25em 0;
 	font-family: 'homestead';
 	font-size: 8em;
 	font-weight: 400;
-	line-height: 0.9
+	line-height: 0.9;
 }
 
 h2 {
 	display: block;
 	padding: 0;
-	margin:
-		0.75em 0
-		0.25em 0;
+	margin: 0.75em 0 0.25em 0;
 	font-family: 'raleway';
 	font-size: 5em;
 	font-weight: 200;
@@ -52,13 +48,12 @@ h3 {
 	font-weight: 300;
 }
 
-p, ul {
+p,
+ul {
 	display: block;
 	text-align: justify;
 	padding: 1em;
-	margin:
-		0.5em 1em
-		1em 1em;
+	margin: 0.5em 1em 1em 1em;
 	font-size: 2em;
 	font-weight: 400;
 }
