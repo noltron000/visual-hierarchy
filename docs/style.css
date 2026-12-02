@@ -2,7 +2,7 @@ body { /* BASE STYLE */
 	font-family: Helvetica;
 	font-size: 18px;
 	color: #555;
-	background-color: #1E2A30;
+	background-color: #1e2a30;
 }
 
 .container { /* Keeps Content Tidy */
@@ -17,14 +17,14 @@ body { /* BASE STYLE */
 	padding: 1rem;
 	width: 600px;
 	border-radius: 1rem;
-	background-color: #F5F5DC
+	background-color: #f5f5dc;
 }
 
 h1 { /* TITLE */
 	font-size: 6em;
 	font-weight: 900;
-	color: #6bd8b0; /*////////////////////////////////// Brightest */
-	text-shadow: .0625em .0625em 0 #4ab38d; /*///////////// Bright */
+	color: #6bd8b0; /*//////////////////////////////////// Brightest */
+	text-shadow: 0.0625em 0.0625em 0 #4ab38d; /*///////////// Bright */
 }
 
 p.subhead { /* SUBTITLE */
@@ -35,8 +35,8 @@ p.subhead { /* SUBTITLE */
 	font-style: italic;
 	line-height: 2em;
 
-	color: #6bd8b0; /*////////////////////////////////// Brightest */
-	text-shadow: .0625em .0625em 0 #4ab38d; /*///////////// Bright */
+	color: #6bd8b0; /*//////////////////////////////////// Brightest */
+	text-shadow: 0.0625em 0.0625em 0 #4ab38d; /*///////////// Bright */
 }
 
 p { /* PARAGRAPH */
@@ -49,8 +49,8 @@ p:not(:last-child) {
 
 a { /* LINKS */
 	text-decoration: none;
-	color: #8faff2; /*///////////////////////////////// Blue Style */
-	text-shadow: .0625em .0625em 0 #7fccb6; /*////////Green Shadow */
+	color: #8faff2; /*/////////////////////////////////// Blue Style */
+	text-shadow: 0.0625em 0.0625em 0 #7fccb6; /*////////Green Shadow */
 }
 
 a:hover {
@@ -58,7 +58,7 @@ a:hover {
 }
 
 a:visited {
-	color: #74a7b2; /*/////////////////////////// Grey-Green Style */
+	color: #74a7b2; /*///////////////////////////// Grey-Green Style */
 }
 
 img.graphic { /* INFOGRAPHICS */
@@ -83,5 +83,5 @@ strong {
 }
 
 .blackboard {
-	color: #999
+	color: #999;
 }
