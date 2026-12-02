@@ -1,0 +1,21 @@
+html,
+body {
+	display: block;
+}
+
+#nyan header p {
+	margin: 0;
+}
+
+#nyan cite {
+	margin: 0;
+	text-align: center;
+	font-size: 0.9em;
+	color: #c9c9c9;
+}
+
+#nyan img {
+	max-width: 36rem;
+	margin: 2rem auto 0;
+	border-radius: 0.5rem;
+}

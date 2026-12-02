@@ -8,9 +8,11 @@
 	font-weight: normal;
 }
 
-html, body {
+html,
+body {
 	color: whitesmoke;
 	background-color: #222;
+	font-family: 'lato', sans-serif;
 	margin: 0;
 	padding: 0;
 	display: flex;
@@ -18,24 +20,20 @@ html, body {
 	justify-content: center;
 }
 
-
 h1 {
 	text-align: center;
 	padding: 0;
-	margin:
-		0.5em 0
-		-0.25em 0;
+	margin: 0.5em 0 -0.25em 0;
 	font-family: 'homestead';
 	font-size: 8em;
 	font-weight: 400;
+	line-height: 0.9;
 }
 
 h2 {
 	display: block;
 	padding: 0;
-	margin:
-		0.75em 0
-		0.25em 0;
+	margin: 0.75em 0 0.25em 0;
 	font-family: 'raleway';
 	font-size: 5em;
 	font-weight: 200;
@@ -50,16 +48,30 @@ h3 {
 	font-weight: 300;
 }
 
-p {
+p,
+ul {
 	display: block;
 	text-align: justify;
-	padding: 0;
-	margin:
-		0.5em 0
-		1em 0;
-	font-family: 'lato';
+	padding: 1em;
+	margin: 0.5em 1em 1em 1em;
 	font-size: 2em;
 	font-weight: 400;
+}
+
+small,
+figcaption {
+	color: #d3e2d8;
+	font-size: 0.9rem;
+	line-height: 1.35;
+}
+
+figcaption {
+	font-weight: bold;
+	text-align: right;
+}
+
+a {
+	color: #a9d8ff;
 }
 
 cite {
@@ -70,7 +82,7 @@ cite {
 	margin-right: 240px;
 }
 
-#content {
+#nyan {
 	height: 100%;
 	width: calc(100% - 320px);
 	margin: 0px;
@@ -82,4 +94,59 @@ cite {
 
 img {
 	width: 65%;
+}
+
+main.index {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+nav {
+	font-size: 1.5rem;
+}
+
+nav ul {
+	padding: 0;
+	list-style-position: inside;
+}
+
+#nyan,
+#starbucks {
+	box-sizing: border-box;
+	width: min(56rem, calc(100% - 2rem));
+	height: auto;
+	margin: clamp(1rem, 4vw, 3rem) auto;
+	padding: clamp(1.25rem, 4vw, 3rem);
+	border-radius: 1rem;
+}
+
+#nyan h1,
+#starbucks h1 {
+	margin: 0 0 0.5rem;
+	font-size: clamp(2.25rem, 8vw, 5rem);
+	line-height: 1;
+}
+
+#nyan h2,
+#starbucks h2 {
+	margin: 1.5rem 0 0.75rem;
+	font-size: clamp(1.75rem, 5vw, 2.75rem);
+}
+
+#nyan p,
+#starbucks p,
+#starbucks ul {
+	margin: 0 0 1.25rem;
+	padding: 0;
+	font-size: clamp(1rem, 2vw, 1.25rem);
+	line-height: 1.6;
+	text-align: left;
+}
+
+#nyan img,
+#starbucks img {
+	display: block;
+	width: 100%;
+	height: auto;
 }
